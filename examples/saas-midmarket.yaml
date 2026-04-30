@@ -1,0 +1,23 @@
+company_name: Acme Operations Inc.
+industry: B2B SaaS — operations workflow software
+headcount: 150
+revenue_arr_usd: 22000000
+current_ai_use: |
+  - Sales: Apollo + Outreach
+  - Support: Intercom (no AI)
+  - Engineering: GitHub Copilot for ~30% of devs
+  - Marketing: 1 freelancer using ChatGPT for blog drafts
+top_pain_points: |
+  - CSAT declining as ticket volume grows; can't hire fast enough
+  - Sales reps complain about manual prep before discovery calls
+  - Engineering velocity flat despite hiring
+  - Marketing pipeline coverage 1.6x; need 3x
+budget_for_ai_initiatives_usd: 250000
+budget_horizon_quarters: 4
+data_assets: |
+  - Salesforce CRM (5y of data)
+  - Intercom support tickets (3y)
+  - Stripe billing
+  - Engineering: GitHub + Linear
+risk_tolerance: moderate
+regulatory_constraints: SOC 2 Type 2 maintained; no HIPAA / no GDPR (US-only)
